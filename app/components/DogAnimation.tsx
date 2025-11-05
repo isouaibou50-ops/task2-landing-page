@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const frames = [
@@ -16,26 +16,26 @@ export default function DogAnimation() {
   useEffect(() => {
     const timer = setInterval(() => {
       setFrameIndex((prev) => (prev + 1) % frames.length);
-    }, 300); // Adjust timing for smooth animation
+    }, 300);
 
     return () => clearInterval(timer);
   }, []);
 
   return (
-    <div className="flex flex-col items-center mt-6 p-6 bg-white rounded-xl shadow-lg">
+    <div className="flex flex-col items-center p-6 bg-white rounded-2xl shadow-2xl">
       <AnimatePresence mode="wait">
         <motion.img
           key={frameIndex}
           src={frames[frameIndex]}
           alt="Dog mascot"
-          className="w-48 h-48 md:w-64 md:h-64"
-          initial={{ opacity: 0, scale: 0.9 }}
+          className="w-56 h-56 md:w-72 md:h-72"
+          initial={{ opacity: 0, scale: 0.8 }}
           animate={{ opacity: 1, scale: 1 }}
-          exit={{ opacity: 0, scale: 0.9 }}
-          transition={{ duration: 0.2 }}
+          exit={{ opacity: 0, scale: 0.8 }}
+          transition={{ duration: 0.25 }}
         />
       </AnimatePresence>
-      <p className="mt-4 text-gray-600 text-center">
+      <p className="mt-4 text-gray-700 text-center text-lg md:text-xl">
         Yay! Your treat is received 🎉
       </p>
     </div>
