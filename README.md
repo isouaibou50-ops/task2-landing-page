@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Idea Guys Task 2 - Landing Page with Mascot
 
-## Getting Started
+## Project Overview
+Responsive landing page in Next.js 16 with mascot animation. Users submit their email, which is stored in Supabase. Mascot animation plays after submission.
 
-First, run the development server:
+## Features
+- Tailwind CSS 3.3 responsive design
+- Email input & validation
+- Mascot animation (4 SVG frames) using Framer Motion
+- Supabase backend for email persistence
+- Polished UI/UX
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## How to Run
+1. Install dependencies: `npm install`
+2. Set up `.env.local` with Supabase URL & anon key
+3. Run dev server: `npm run dev`
+4. Open [http://localhost:3000](http://localhost:3000)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Stack
+- Next.js 16 (App Router)
+- Tailwind CSS
+- Framer Motion
+- Supabase
+- TypeScript
+- Git for version control
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Animation Approach
+- Loop through 4 SVG frames with fade + scale transitions
+- Animate smoothly for Duolingo-like quality
+- Responsive and mobile-friendly
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Backend
+- Supabase table `emails` stores submitted emails
+- API route `/api/submit-email` handles submissions
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy  Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Submission
+- GitHub repository link
+- Live deployment (Vercel)
+- Screen recording showing:
+  - Landing page
+  - Email submission
+  - Mascot animation
+  - Backend email saved
